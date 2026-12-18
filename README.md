@@ -13,8 +13,12 @@ Every story comes with something you can try yourself: a prompt, a checklist, a 
 
 ### 🧪 Try it, tell me what happened
 
-Try-it kits for each video are coming here soon.
+| Kit | What you get |
+| --- | --- |
+| [T01 · Audit before you copy](./T01-audit-before-copy/) | A prompt to audit a repo before you copy it, plus the bug pattern from the story |
+
 Tried something from a video? Tell me if it worked, or where it didn't.
+👉 [Tried it? Tell me what happened](https://github.com/brackydev/brackydev/issues/new?template=tried-it.yml)
 
 ---
 

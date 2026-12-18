@@ -1,0 +1,45 @@
+name: I tried it
+description: Tried something from a Bracky video? Tell me what happened.
+title: "[Tried it] "
+labels:
+  - tried-it
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying it. Real results (including "it didn't work") are the most useful.
+        Please don't paste secrets, private code or company names.
+  - type: dropdown
+    id: kit
+    attributes:
+      label: Which video / kit?
+      options:
+        - T01 – Audit before you copy
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Found a real problem
+        - Tried it, nothing found
+        - It fixed my problem
+        - Didn't work for me
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you try, what did the AI say, and what did you find when you checked?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (optional)
+      description: A public repo, PR, gist or post, if you have one.
+    validations:
+      required: false
