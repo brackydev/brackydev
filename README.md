@@ -16,6 +16,7 @@ Every story comes with something you can try yourself: a prompt, a checklist, a 
 | Kit | What you get |
 | --- | --- |
 | [T01 · Audit before you copy](./T01-audit-before-copy/) | A prompt to audit a repo before you copy it, plus the bug pattern from the story |
+| [T02 · MCP is just APIs](./T02-mcp-is-just-apis/) | Run Figma's MCP server locally via the desktop app, a debug checklist, and a prompt to find the failing layer |
 
 Tried something from a video? Tell me if it worked, or where it didn't.
 👉 [Tried it? Tell me what happened](https://github.com/brackydev/brackydev/issues/new?template=tried-it.yml)

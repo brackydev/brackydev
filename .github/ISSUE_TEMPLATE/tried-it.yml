@@ -15,6 +15,7 @@ body:
       label: Which video / kit?
       options:
         - T01 – Audit before you copy
+        - T02 – MCP is just APIs (Figma local MCP)
         - Other
     validations:
       required: true
